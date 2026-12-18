@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Favour Gbubemi Atselefun — GRC, IT Audit &amp; IT Support</title>
+<meta name="description" content="Portfolio of Favour Gbubemi Atselefun: MSc Cyber Security at UCLan (2027), BSc Software Engineering, aspiring GRC and IT Audit analyst with IT support and incident documentation experience. Preston, Manchester and London.">
+<style>
+  :root{
+    --ink:#14213d; --ink-soft:#3c4a63; --muted:#5b6b84;
+    --bg:#f6f8fb; --card:#ffffff; --line:#dbe3ee;
+    --accent:#0e7c86; --accent-dark:#0a5c64; --accent-soft:#e3f2f3;
+    --gold:#c99a2c; --radius:14px;
+    --shadow:0 2px 10px rgba(20,33,61,.07),0 10px 30px rgba(20,33,61,.05);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.6; font-size:17px;
+  }
+  a{color:var(--accent-dark); text-underline-offset:2px}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--gold); outline-offset:2px; border-radius:4px}
+  .skip-link{
+    position:absolute; left:-9999px; top:0; background:var(--ink); color:#fff;
+    padding:.6rem 1rem; z-index:10; border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{left:0; color:#fff}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 1.25rem}
+
+  header.hero{
+    background:linear-gradient(150deg,#101c36 0%,#16324f 55%,#0e5560 100%);
+    color:#eef3f9; padding:3.5rem 0 3rem;
+  }
+  .eyebrow{
+    text-transform:uppercase; letter-spacing:.14em; font-size:.8rem;
+    color:#9fd8dc; font-weight:700; margin:0 0 .75rem;
+  }
+  h1{font-size:clamp(2rem,5vw,3.1rem); line-height:1.12; margin:0 0 .6rem; font-weight:800}
+  .tagline{font-size:clamp(1.05rem,2.4vw,1.3rem); color:#cfe0ef; margin:0 0 1.4rem; max-width:44rem}
+  .hero-facts{display:flex; flex-wrap:wrap; gap:.55rem; margin:0 0 1.8rem; padding:0; list-style:none}
+  .hero-facts li{
+    background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.25);
+    padding:.3rem .8rem; border-radius:999px; font-size:.92rem;
+  }
+  .cta-row{display:flex; flex-wrap:wrap; gap:.8rem}
+  .btn{
+    display:inline-block; padding:.75rem 1.5rem; border-radius:999px;
+    font-weight:700; text-decoration:none; font-size:1rem;
+  }
+  .btn-primary{background:var(--gold); color:#1c1602}
+  .btn-primary:hover{background:#dcb04a; color:#1c1602}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55); color:#fff}
+  .btn-ghost:hover{border-color:#fff; color:#fff}
+
+  main{padding:2.6rem 0 1rem}
+  section{margin-bottom:3rem}
+  h2{
+    font-size:1.65rem; margin:0 0 .4rem; padding-bottom:.45rem;
+    border-bottom:3px solid var(--accent-soft); position:relative;
+  }
+  h2::after{
+    content:""; position:absolute; left:0; bottom:-3px; width:64px; height:3px;
+    background:var(--accent);
+  }
+  .section-intro{color:var(--ink-soft); max-width:46rem; margin:.6rem 0 1.4rem}
+
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:1.15rem}
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:1.3rem 1.35rem; box-shadow:var(--shadow);
+    display:flex; flex-direction:column;
+  }
+  .card h3{margin:.15rem 0 .5rem; font-size:1.18rem; line-height:1.3}
+  .card h3 a{text-decoration:none; color:var(--ink)}
+  .card h3 a:hover{color:var(--accent-dark); text-decoration:underline}
+  .card p{margin:0 0 1rem; color:var(--ink-soft); font-size:.98rem; flex:1}
+  .card .meta{font-size:.85rem; color:var(--muted); margin:0}
+  .kicker{
+    font-size:.74rem; font-weight:800; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--accent-dark); margin:0;
+  }
+  .tags{display:flex; flex-wrap:wrap; gap:.4rem; margin:0 0 1rem; padding:0; list-style:none}
+  .tags li{
+    background:var(--accent-soft); color:var(--accent-dark);
+    font-size:.8rem; font-weight:600; padding:.15rem .6rem; border-radius:999px;
+  }
+
+  .skills{display:flex; flex-wrap:wrap; gap:.55rem; padding:0; margin:0; list-style:none}
+  .skills li{
+    background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:.45rem 1rem; font-weight:600; font-size:.95rem; box-shadow:var(--shadow);
+  }
+  .note{color:var(--muted); font-size:.94rem; margin-top:1rem}
+
+  .timeline{list-style:none; margin:0; padding:0; border-left:3px solid var(--line)}
+  .timeline li{position:relative; padding:0 0 1.6rem 1.6rem}
+  .timeline li::before{
+    content:""; position:absolute; left:-9px; top:6px; width:15px; height:15px;
+    border-radius:50%; background:var(--accent); border:3px solid var(--bg);
+  }
+  .timeline h3{margin:0 0 .2rem; font-size:1.12rem}
+  .timeline .when{color:var(--accent-dark); font-weight:700; font-size:.9rem; margin:0 0 .35rem}
+  .timeline p{margin:0; color:var(--ink-soft); max-width:46rem}
+
+  .availability{
+    background:var(--card); border:1px solid var(--line); border-left:6px solid var(--gold);
+    border-radius:var(--radius); padding:1.4rem 1.5rem; box-shadow:var(--shadow);
+  }
+  .availability p{margin:.3rem 0; color:var(--ink-soft)}
+  .availability strong{color:var(--ink)}
+
+  footer{
+    background:#101c36; color:#c9d6e6; padding:2.2rem 0; margin-top:1rem;
+    font-size:.95rem;
+  }
+  footer a{color:#9fd8dc}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between; align-items:center}
+  footer p{margin:0}
+
+  @media (max-width:560px){
+    body{font-size:16px}
+    header.hero{padding:2.4rem 0 2.2rem}
+    .grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">GRC · IT Audit · Information Security · IT Support</p>
+    <h1>Favour Gbubemi Atselefun</h1>
+    <p class="tagline">MSc Cyber Security student building towards GRC and IT Audit — with hands-on IT support experience, incident documentation from a cybersecurity internship, and a portfolio that shows the work, not just the words.</p>
+    <ul class="hero-facts">
+      <li>MSc Cyber Security, UCLan — graduating 2027</li>
+      <li>BSc Software Engineering, Babcock University</li>
+      <li>Based in Preston · Manchester &amp; London</li>
+      <li>Python · SQL · Windows troubleshooting</li>
+    </ul>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#projects">View my projects</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/favour-atselefun-31ab65386" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/favour-atselefun" rel="noopener">GitHub profile</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <section aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    <p class="section-intro">
+      I am a full-time MSc Cyber Security student at the University of Central Lancashire (to May 2027)
+      with a BSc in Software Engineering from Babcock University. During a cybersecurity internship at
+      Milaha in Qatar I documented and tracked more than 50 security incidents, and I have extensive
+      first-line troubleshooting experience supporting staff in the UK and abroad. I have built three
+      websites — including a fully working university-hosted site built alone from start to finish — and
+      completed an authorised lab vulnerability assessment with a written findings report. My direction
+      is GRC and IT Audit: risk thinking, control knowledge, clear documentation and evidence that stands up.
+    </p>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Portfolio projects</h2>
+    <p class="section-intro">
+      Eight projects on GitHub. Where a project uses a sample organisation or dataset, it is clearly
+      labelled fictional — the method is real, the client is not invented.
+    </p>
+    <div class="grid">
+
+      <article class="card">
+        <p class="kicker">GRC</p>
+        <h3><a href="https://github.com/favour-atselefun/grc-risk-register" rel="noopener">GRC Risk Register</a></h3>
+        <p>Risk scoring, owners, treatment plans and review cycles for a fictional SME — how a risk register stays a living control instead of a spreadsheet nobody opens.</p>
+        <ul class="tags"><li>Risk assessment</li><li>Governance</li></ul>
+        <p class="meta">README + risk register (CSV)</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">Frameworks</p>
+        <h3><a href="https://github.com/favour-atselefun/nist-csf-gap-assessment" rel="noopener">NIST CSF Gap Assessment</a></h3>
+        <p>Current vs target maturity against the NIST Cybersecurity Framework functions, with prioritised remediation for a fictional organisation.</p>
+        <ul class="tags"><li>NIST CSF</li><li>Maturity</li></ul>
+        <p class="meta">README + gap assessment (CSV)</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">IT Audit</p>
+        <h3><a href="https://github.com/favour-atselefun/iso27001-control-evidence-map" rel="noopener">ISO 27001 Control &amp; Evidence Map</a></h3>
+        <p>Annex A themes mapped to the practical evidence an auditor asks for, control by control — and the common findings when that evidence is missing.</p>
+        <ul class="tags"><li>ISO 27001</li><li>Evidence</li></ul>
+        <p class="meta">README + control map (CSV)</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">Incident response</p>
+        <h3><a href="https://github.com/favour-atselefun/incident-documentation-toolkit" rel="noopener">Incident Documentation Toolkit</a></h3>
+        <p>Incident template, severity guide, sample log and a Python summariser — built from the documentation discipline I practised tracking 50+ incidents at Milaha.</p>
+        <ul class="tags"><li>Documentation</li><li>Python</li></ul>
+        <p class="meta">Templates + Python script + sample data</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">IT Support</p>
+        <h3><a href="https://github.com/favour-atselefun/it-support-troubleshooting-toolkit" rel="noopener">IT Support Troubleshooting Toolkit</a></h3>
+        <p>Ticket triage template, Windows troubleshooting checklist, escalation guide, fictional sample tickets and a safe read-only diagnostic script.</p>
+        <ul class="tags"><li>Service desk</li><li>Windows</li><li>Python</li></ul>
+        <p class="meta">Guides + sample tickets (CSV) + script</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">Data analysis</p>
+        <h3><a href="https://github.com/favour-atselefun/python-sql-security-data-lab" rel="noopener">Python &amp; SQL Security Data Lab</a></h3>
+        <p>38 fictional incidents analysed in Python and SQL: trends, repeat-asset flags and an escalation-compliance check — turning an incident log into decisions.</p>
+        <ul class="tags"><li>Python</li><li>SQL</li><li>Metrics</li></ul>
+        <p class="meta">Dataset + analysis script + queries + findings</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">IT Audit</p>
+        <h3><a href="https://github.com/favour-atselefun/mock-it-audit-report" rel="noopener">Mock IT Audit Report</a></h3>
+        <p>A complete mock audit of a fictional SME: scope, ISO 27001/NIST criteria, seven findings with risk ratings, and a management action plan with follow-up re-testing.</p>
+        <ul class="tags"><li>Audit findings</li><li>ISO 27001</li><li>NIST CSF</li></ul>
+        <p class="meta">Report + findings register + action plan</p>
+      </article>
+
+      <article class="card">
+        <p class="kicker">Web</p>
+        <h3><a href="https://github.com/favour-atselefun/favour-atselefun.github.io" rel="noopener">This Portfolio Website</a></h3>
+        <p>A single-file, accessible, responsive site with no external assets — hand-built HTML and CSS, hosted on GitHub Pages.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>Accessibility</li></ul>
+        <p class="meta">index.html — view source, it is all there</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section aria-labelledby="skills-heading">
+    <h2 id="skills-heading">Skills</h2>
+    <p class="section-intro">What I can evidence today — from study, internship, support work and the projects above.</p>
+    <ul class="skills">
+      <li>Incident documentation &amp; tracking</li>
+      <li>Risk assessment</li>
+      <li>Windows troubleshooting</li>
+      <li>First-line IT support</li>
+      <li>Technical documentation</li>
+      <li>Python</li>
+      <li>SQL</li>
+      <li>Information &amp; network security fundamentals</li>
+      <li>Microsoft Office / Excel</li>
+      <li>Customer service &amp; stakeholder communication</li>
+      <li>Website building (HTML/CSS)</li>
+    </ul>
+    <p class="note">CompTIA A+ Core 1 and Core 2 training completed. I state training as training — certifications are only claimed once passed.</p>
+  </section>
+
+  <section aria-labelledby="experience-heading">
+    <h2 id="experience-heading">Experience &amp; education</h2>
+    <ol class="timeline">
+      <li>
+        <h3>MSc Cyber Security — University of Central Lancashire</h3>
+        <p class="when">January 2026 – May 2027 (expected)</p>
+        <p>Full-time postgraduate study in Preston, building towards GRC, IT Audit and information security roles. Coursework includes an authorised lab virtual-machine vulnerability assessment with a written findings report.</p>
+      </li>
+      <li>
+        <h3>First-line IT support &amp; troubleshooting — UK and abroad</h3>
+        <p class="when">Ongoing alongside study and previous roles</p>
+        <p>Extensive hands-on support for staff IT issues: triage, Windows troubleshooting, account and application problems, and clear documentation so issues stay fixed.</p>
+      </li>
+      <li>
+        <h3>Cybersecurity Intern — Milaha, Qatar</h3>
+        <p class="when">January – June 2024</p>
+        <p>Documented and tracked 50+ security incidents, supporting consistent severity classification, follow-up and reporting.</p>
+      </li>
+      <li>
+        <h3>BSc Software Engineering — Babcock University</h3>
+        <p class="when">Graduated 2025 · 2:1-equivalent</p>
+        <p>Software engineering degree including three websites, one a fully working university-hosted site built alone from start to finish. Python and SQL throughout.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="availability-heading">
+    <h2 id="availability-heading">Availability</h2>
+    <div class="availability">
+      <p><strong>Now:</strong> part-time IT support work alongside my MSc, based in Preston and able to travel across Lancashire and Manchester.</p>
+      <p><strong>From summer 2027:</strong> graduate roles in GRC, IT Audit, information security, SOC and IT support — Preston, Manchester or London.</p>
+      <p><strong>Contact:</strong> the fastest way to reach me is <a href="https://www.linkedin.com/in/favour-atselefun-31ab65386" rel="noopener">LinkedIn</a>. My code and project write-ups are on <a href="https://github.com/favour-atselefun" rel="noopener">GitHub</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© Favour Gbubemi Atselefun · Preston, United Kingdom</p>
+    <p>
+      <a href="https://github.com/favour-atselefun" rel="noopener">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/favour-atselefun-31ab65386" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
